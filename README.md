@@ -1,4 +1,4 @@
-# Kronix - Agency Landing Page
+# Finance - Agency Landing Page
 
 A responsive landing page for a design agency, built with HTML, CSS and JavaScript.
 
