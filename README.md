@@ -4,8 +4,7 @@ A responsive landing page for a design agency, built with HTML, CSS and JavaScri
 
 ## Live Demo
 
-[View the live site](https://zahida-webdeveloper.github.io/Finance-website/agency-website/)
-
+[View the live site].(https://zahida-webdeveloper.github.io/Finance-website/).
 ## Features
 
 - Fully responsive (desktop, tablet and mobile)
